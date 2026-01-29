@@ -1,0 +1,22 @@
+{
+  "name": "training-profile-toolkit",
+  "owner": {
+    "name": "lpl",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Top-down training performance profiling toolkit for PyTorch + DeepSpeed workloads",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "profile-training",
+      "description": "Complete top-down performance profiling pipeline: from nsys/torch.profiler/pyinstrument traces to hierarchical time attribution with source code mapping",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/profile-training"
+      ]
+    }
+  ]
+}
